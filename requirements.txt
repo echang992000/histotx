@@ -1,0 +1,29 @@
+# Core dependencies
+torch>=2.0
+torchvision>=0.15
+timm>=0.9
+
+# Spatial transcriptomics
+hest>=0.1
+scanpy>=1.9
+anndata>=0.9
+
+# Image processing
+scikit-image>=0.21
+pillow>=10.0
+opencv-python>=4.8
+
+# Data handling
+numpy>=1.24
+pandas>=2.0
+h5py>=3.9
+
+# Utilities
+tqdm>=4.65
+huggingface-hub>=0.16
+matplotlib>=3.7
+seaborn>=0.12
+
+# Jupyter
+jupyter>=1.0
+ipywidgets>=8.0
